@@ -1,0 +1,55 @@
+.address{
+    width: 1269px;
+    height: 92px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #E2E2E2;
+    font-size: 0.875rem;
+    color: #757575;
+    line-height: 1.25rem;
+    font-family:  sansNum;
+    padding: 1.25rem;
+    margin-left: auto;
+    margin-right: auto;
+    flex-direction: row;
+    .phone{
+        font-family: sansNum;
+    }
+    .working-hours{
+        gap: 0.5rem;
+    }
+    .detail-address{
+        font-size: 0.875rem;
+    color: #757575;
+    line-height: 1.25rem;
+    font-family:  sansNum;
+    }
+    
+    .go-to-top{
+        width: 96px;
+        height: 44px;
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -1px rgba(0, 0, 0, .06);
+        border-radius: 0.75rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding-left: 0.25rem;
+        padding-right: 0.5rem;
+        background-color: rgba(255, 255, 255, 1);
+        &:hover{
+            color: black;
+        }
+        a{
+            text-decoration: none;
+            color: #757575;
+        &:hover{
+            color: black;
+        }
+        }
+        
+
+    }
+
+    
+}
